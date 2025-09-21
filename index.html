@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Layout Demo</title>
+  <link rel="stylesheet" href="pretty.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="header-content">
+      <h1>Responsive Web Design</h1>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Container using CSS Grid -->
+  <div class="main-container">
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <section id="home" class="hero">
+        <h2>Welcome to Our Site</h2>
+        <p>This responsive layout uses CSS Grid for the overall structure and Flexbox for internal alignments like navigation and cards. It adapts seamlessly to different devices.</p>
+      </section>
+
+      <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We create modern, responsive websites that work beautifully on all devices.</p>
+      </section>
+
+      <!-- Cards Section using Flexbox -->
+      <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Web Design</h3>
+            <p>Beautiful, user-friendly designs tailored to your needs.</p>
+          </div>
+          <div class="card">
+            <h3>Development</h3>
+            <p>Robust and scalable web applications built with modern tech.</p>
+          </div>
+          <div class="card">
+            <h3>Consulting</h3>
+            <p>Expert advice to optimize your digital presence.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sidebar using Grid Placement -->
+    <aside class="sidebar" id="contact">
+      <h2>Quick Links</h2>
+      <ul class="sidebar-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+      <div class="contact-info">
+        <h3>Contact Info</h3>
+        <p>Email: hazllanc@example.com</p>
+        
+      </div>
+    </aside>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 . All rights reserved.</p>
+  </footer>
+</body>
+</html>
